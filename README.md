@@ -9,7 +9,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com).
 
 1 star solutions:
 
-- [ ] Day 3 (1/2)
+- [ ] Day 3
 
 0 star solutions:
 
