@@ -6,6 +6,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com).
 
 - Day 1
 - Day 2
+- Day 4 (used Claude to guide me with hints on pt 1)
 - Day 5
 
 1 star solutions:
@@ -14,7 +15,6 @@ My solutions to [Advent of Code 2026](https://adventofcode.com).
 
 0 star solutions:
 
-- Day 4
 - Day 6
 - Day 7
 - Day 8
